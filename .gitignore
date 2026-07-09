@@ -1,0 +1,22 @@
+# Python
+.venv/
+venv/
+env/
+ai-service/.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# Environment
+.env
+.env*
+
+/generated/prisma
